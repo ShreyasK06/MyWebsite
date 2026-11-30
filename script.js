@@ -97,6 +97,8 @@
 
   /* ---------- Render: projects ---------- */
   const visuals = {
+    guard: () => `<div class="pv pv-center"><div class="gd-wrap"><div class="gd-q">"delete all orders"</div><div class="gd-stages"><i class="ok"></i><i class="ok"></i><i class="no"></i><i></i><i></i><i></i></div><div class="gd-res">BLOCKED <span>input_guard</span></div></div></div>`,
+    swipe: () => `<div class="pv pv-center"><div class="sw-wrap"><div class="sw-pad"><div class="sw-fingers"><i></i><i></i><i></i></div></div><div class="sw-keys"><kbd>⌥</kbd><kbd>⇥</kbd></div></div></div>`,
     mathboard: () => `
       <div class="pv pv-mathboard">
         <div class="mb-toolbar"><span></span><span></span><span></span></div>

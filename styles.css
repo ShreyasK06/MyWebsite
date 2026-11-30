@@ -494,6 +494,24 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .ticker span:nth-child(3) { animation-delay: .3s; }
 @keyframes tickerSlide { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: translateX(0); } }
 .checkerboard { width: 55%; max-width: 220px; aspect-ratio: 1; background: repeating-conic-gradient(#8b4513 0% 25%, #f4d19b 0% 50%) 0 0 / 25% 25%; border: 2px solid #3b2711; border-radius: 4px; transform: rotateX(20deg); box-shadow: 0 20px 40px -20px rgba(0,0,0,.6); }
+.gd-wrap { display: flex; flex-direction: column; gap: 12px; align-items: center; font-family: var(--mono); font-size: clamp(11px, 1.5vw, 14px); }
+.gd-q { padding: 8px 14px; border-radius: 8px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); color: #e7e9ee; }
+.gd-stages { display: flex; gap: 6px; }
+.gd-stages i { width: clamp(16px, 2.6vw, 26px); height: 10px; border-radius: 5px; background: rgba(255,255,255,.12); animation: slideUp .5s ease both; }
+.gd-stages i.ok { background: var(--a4); }
+.gd-stages i.no { background: #f87171; box-shadow: 0 0 10px #f87171; }
+.gd-stages i:nth-child(2) { animation-delay: .15s; }
+.gd-stages i:nth-child(3) { animation-delay: .3s; }
+.gd-res { color: #f87171; font-weight: 700; letter-spacing: .06em; }
+.gd-res span { color: #cbd5e1; font-weight: 400; letter-spacing: 0; margin-left: 6px; }
+.sw-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.sw-pad { width: clamp(130px, 22vw, 190px); aspect-ratio: 16 / 10; border-radius: 12px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; overflow: hidden; }
+.sw-fingers { display: flex; gap: 10px; animation: swipeX 2.4s ease-in-out infinite; }
+.sw-fingers i { width: 14px; height: 14px; border-radius: 50%; background: #c7d2fe; box-shadow: 0 0 10px rgba(199,210,254,.8); }
+@keyframes swipeX { 0%,100% { transform: translateX(-30px); } 50% { transform: translateX(30px); } }
+.sw-keys { display: flex; gap: 8px; }
+.sw-keys kbd { min-width: 34px; padding: 5px 10px; text-align: center; border-radius: 7px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); color: #e7e9ee; font-family: var(--mono); font-size: 14px; }
+.sw-keys kbd:first-child { background: rgba(129,140,248,.3); }
 
 /* ---------- Responsive tweaks ---------- */
 @media (max-width: 1023px) { .project { min-height: auto; padding-top: 1rem; } }

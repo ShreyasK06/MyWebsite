@@ -78,6 +78,31 @@ window.SITE = {
   // colors: [light, dark] feed the card's radial gradient; visual picks the CSS preview.
   projects: [
     {
+      title: 'text2sql-guard: Text-to-SQL That Treats the Model as Untrusted',
+      name: 'text2sql-guard', colors: ['#22d3ee', '#164e63'], visual: 'guard',
+      desc: 'A text-to-SQL service for PostgreSQL where every generated query passes eight stages, six of which can refuse it, before a read-only database user returns masked, role-scoped rows.',
+      bullets: [
+        'sqlglot AST validation, role allowlists, an EXPLAIN cost gate, a sandboxed read-only Postgres role, PII masking and an audit log. Every refusal carries a rule id and a plain reason.',
+        'Tested against 219 adversarial SQL items: all blocked in both the dev and held-out splits, with the false-block rate on benign queries reported too (0% dev, 5% held-out).',
+        'React console, audit log and policy explorer. The live demo replays real recorded responses, not a running service, and the README spells out what is not validated.',
+      ],
+      tech: ['Python', 'FastAPI', 'PostgreSQL', 'sqlglot', 'React', 'TypeScript'],
+      link: 'https://github.com/ShreyasK06/text2sql-guard',
+      demo: 'https://shreyask06.github.io/text2sql-guard/',
+    },
+    {
+      title: 'AltTabGesture: Windows-Style Three-Finger Window Switching for macOS',
+      name: 'AltTabGesture', colors: ['#818cf8', '#312e81'], visual: 'swipe',
+      desc: 'A menu-bar app that turns a three-finger trackpad swipe into a held Option+Tab, so the AltTab window switcher can be driven by gesture alone.',
+      bullets: [
+        'Reads raw touches from Apple\'s private MultitouchSupport framework, recognises three-finger swipes and ignores two-finger scrolling and accidental touches.',
+        'Swipe left or right to step through windows, up or down to move between rows, lift to commit, and tap to close the front window.',
+        'Built to fail safe: the held Option key is released on gesture end, quit, sleep and lost permissions, backed by two watchdog timeouts.',
+      ],
+      tech: ['Swift', 'macOS', 'CGEvent', 'Multitouch', 'Accessibility API'],
+      link: 'https://github.com/ShreyasK06/AltTabGesture',
+    },
+    {
       title: 'MathBoard: Handwritten Math, Solved Step by Step',
       name: 'MathBoard', colors: ['#6a5acd', '#14235c'], visual: 'mathboard',
       desc: 'Draw an equation on a canvas and get a symbolic solution back.',
